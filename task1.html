@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="heading">Basic info Form</h1>
+      <form class="info-form">
+        <div>
+          <label for="firstname">First Name :</label>
+          <input type="text" id="firstname" />
+        </div>
+        <div>
+          <label for="lastname">Last Name :</label>
+          <input type="text" id="lastname" />
+        </div>
+        <div>
+          <label for="email">Email :</label>
+          <input type="text" id="email" />
+        </div>
+        <button type="submit" class="submit-button">Submit</button>
+      </form>
+      <hr />
+      <div id="output">
+        <h3>Submitted Data:</h3>
+        <p>First Name: <span id="outFirst"></span></p>
+        <p>Last Name: <span id="outLast"></span></p>
+        <p>Email: <span id="outEmail"></span></p>
+      </div>
+    </div>
+    <script src="./js/task1.js"></script>
+  </body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="task4.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="form-header">
+        <h1>Registration Form</h1>
+      </div>
+
+      <form id="registerForm" class="form-body" novalidate>
+        <div class="name-row">
+          <div class="field-group half">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" />
+            <small class="error" id="firstNameError"></small>
+          </div>
+
+          <div class="field-group half">
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" />
+            <small class="error" id="lastNameError"></small>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="birthDate">Date of Birth</label>
+          <div class="date-input-wrapper">
+            <input type="date" id="birthDate" />
+            <span class="calendar-box">📅</span>
+          </div>
+          <small class="error" id="birthDateError"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="email">Email Address</label>
+          <input type="text" id="email" />
+          <small class="error" id="emailError"></small>
+        </div>
+
+        <div class="field-group">
+          <input type="text" id="confirmEmail" placeholder="Confirm Email" />
+          <small class="error" id="confirmEmailError"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" />
+          <small class="error" id="passwordError"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="confirmPassword">Confirm Password</label>
+          <input type="password" id="confirmPassword" />
+          <small class="error" id="confirmPasswordError"></small>
+        </div>
+
+        <button type="submit" class="register-btn">Register</button>
+
+        <p class="bottom-text" id="bottomText">
+          Please fix the errors above to submit the form.
+        </p>
+      </form>
+    </div>
+
+    <script src="./js/task4.js"></script>
+  </body>
+</html>
